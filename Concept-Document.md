@@ -47,7 +47,7 @@ Each weapon available to the player has its own math-based firing solution, whet
 
 ***
 
-**PREMISE: **
+**PREMISE:**
  _“Commander, your mission is to destroy the enemy and achieve victory. You will fight across various different terrains, from flat to mountainous, and grassy to arid. There will be plenty of targets, but I trust your wits. Happy hunting, Commander.”_
 
 
