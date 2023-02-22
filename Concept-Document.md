@@ -1,6 +1,6 @@
-TITLE: _Tankometry_
-NAME: Jake Post
-DATE: 20 February, 2023
+* TITLE: _Tankometry_
+* NAME: Jake Post
+* DATE: 20 February, 2023
 
 **TABLE OF CONTENTS:**
 1. Game Overview
