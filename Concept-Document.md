@@ -26,7 +26,7 @@ DATE: 20 February, 2023
 **HIGH CONCEPT:**
 _Tankometry_ is an educational 2D artillery game where players take command of tiny tanks and destroy each other with the power of math. Players will be placed in various battle scenarios where they can select from a variety of different weapons that use different equations, then calculate the trajectory to the enemy, and open fire. 
 
-_**Tankometry**: “Graphing Calculator: The Video Game.” The only place where y-intercepts become missiles and tangent waves become level bombers! No longer will you be destroyed by math; now you have become the harbinger of its destruction!_
+_**Tankometry**: It's like “Graphing Calculator: The Video Game.” The only place where y-intercepts become missiles and tangent waves become level bombers! No longer will you be destroyed by math; now you have become the harbinger of its destruction!_
 
 
 ***
