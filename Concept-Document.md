@@ -18,7 +18,7 @@
 * PLATFORM: PC Standalone
 * Genre: Artillery, Educational
 * Rating: (E) ESRB
-* Target Audience: Students, 8+
+* Target Audience: Students, 10+
 
 
 ***
