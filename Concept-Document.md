@@ -14,11 +14,11 @@ DATE: 20 February, 2023
 ***
 
 **GAME OVERVIEW:**
-Title: _Tankometry_
-PLATFORM: PC Standalone
-Genre: Artillery, Educational
-Rating: (E) ESRB
-Target Audience: Students, 8+
+* Title: _Tankometry_
+* PLATFORM: PC Standalone
+* Genre: Artillery, Educational
+* Rating: (E) ESRB
+* Target Audience: Students, 8+
 
 
 ***
